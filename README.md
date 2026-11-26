@@ -14,6 +14,18 @@
   <sub>B.Tech CSE at IIITDM Jabalpur · 2023–2027 · C4GT'26 Contributor · Building from interface to infrastructure</sub>
 </p>
 
+## AI-agent evaluation
+
+### Grading loop for AI-built modules · Fusion ERP
+
+> **100+ module pull requests from 99 students since it launched on 15 Nov 2026.** Each student builds an ERP module from a written spec with an AI coding agent. This loop decides when a module can merge without rework, and it is built so that neither the agent nor the student can game the score.
+
+- A fresh reviewer agent scores 9 dimensions and re-runs every gate itself: lint, import contracts, coverage floors, pytest and Playwright. Every score must rest on a command it ran that round. [#563](https://github.com/FusionIIIT/Fusion-Integrated/pull/563)
+- Mutation check: the reviewer breaks three spec rules the author did not pick and confirms a test fails.
+- Anti-gaming rules: changes to CI, test config or the harness, text that addresses the reviewer, and skipped or excluded tests are all Blockers.
+- Built a real-stack Playwright harness that found 5 bugs unit and API tests had missed, including an unguarded route in the reference module every agent copies. [#564](https://github.com/FusionIIIT/Fusion-Integrated/pull/564) · [#570](https://github.com/FusionIIIT/Fusion-Integrated/pull/570)
+- Pair mode: a second student, on a model from a different provider, writes frozen tests from the spec before the AI sees any code. [#574](https://github.com/FusionIIIT/Fusion-Integrated/pull/574)
+
 ## Selected engineering work
 
 <p align="center">
