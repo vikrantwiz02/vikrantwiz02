@@ -53,7 +53,7 @@
 
       <rect x="388" width="181" height="38" rx="10" fill="#ffffff" fill-opacity="0.055" stroke="#fbbf24" stroke-opacity="0.34"/>
       <text x="404" y="17" fill="#a9a4b8" font-size="9" font-weight="700" letter-spacing="1">PROJECTS</text>
-      <text x="404" y="31" fill="#ffffff" font-size="13" font-weight="700">3 live systems</text>
+      <text x="404" y="31" fill="#ffffff" font-size="13" font-weight="700">3 featured</text>
     </g>
 
     <circle cx="983" cy="200" r="119" fill="#ffffff" fill-opacity="0.018" stroke="#ffffff" stroke-opacity="0.07"/>

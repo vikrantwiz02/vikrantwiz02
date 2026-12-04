@@ -25,27 +25,6 @@
 - A Playwright harness on the real stack found 5 bugs that unit and API tests had missed, including an unguarded route in the reference module. [#564](https://github.com/FusionIIIT/Fusion-Integrated/pull/564) · [#570](https://github.com/FusionIIIT/Fusion-Integrated/pull/570)
 - Pair mode: a second student, using a model from a different provider, writes frozen tests from the spec before the AI sees any code. [#574](https://github.com/FusionIIIT/Fusion-Integrated/pull/574)
 
-## Projects
-
-<p align="center">
-  <a href="https://github.com/vikrantwiz02/KansoState"><img src="./assets/kansostate-card.svg" width="49%" alt="KansoState — real-time meeting intelligence" /></a>
-  <a href="https://github.com/vikrantwiz02/GridShift"><img src="./assets/gridshift-card.svg" width="49%" alt="GridShift — renewable-aware workload scheduling" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/vikrantwiz02/mcp-warden"><img src="./assets/mcp-warden-card.svg" width="49%" alt="mcp-warden — policy-based security middleware" /></a>
-  <a href="https://github.com/vikrantwiz02/GitMaintainer"><img src="./assets/gitmaintainer-card.svg" width="49%" alt="GitMaintainer — priority inbox for maintainers" /></a>
-</p>
-
-<p align="center">
-  <sub>
-    Live: <a href="https://kansostate.vikrantkumar.site">KansoState</a> ·
-    <a href="https://gridshift.vikrantkumar.site">GridShift</a> ·
-    <a href="https://git-maintainer-web.vercel.app">GitMaintainer</a> ·
-    Package: <a href="https://www.npmjs.com/package/mcp-warden">mcp-warden</a>
-  </sub>
-</p>
-
 ## Open-source work
 
 ### Fusion ERP
@@ -69,6 +48,24 @@
 - Permissions and CI security fixes: [#10795](https://github.com/medic/cht-core/pull/10795), [#10837](https://github.com/medic/cht-core/pull/10837), [#10857](https://github.com/medic/cht-core/pull/10857)
 
 [All merged CHT PRs →](https://github.com/medic/cht-core/pulls?q=is%3Apr+is%3Amerged+author%3Avikrantwiz02)
+
+## Projects
+
+<p align="center">
+  <a href="https://github.com/vikrantwiz02/KansoState"><img src="./assets/kansostate-card.svg" width="49%" alt="KansoState — real-time meeting intelligence" /></a>
+  <a href="https://github.com/vikrantwiz02/mcp-warden"><img src="./assets/mcp-warden-card.svg" width="49%" alt="mcp-warden — policy-based security middleware" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/vikrantwiz02/GitMaintainer"><img src="./assets/gitmaintainer-card.svg" width="49%" alt="GitMaintainer — priority inbox for maintainers" /></a>
+</p>
+
+<p align="center">
+  <sub>
+    Live: <a href="https://git-maintainer-web.vercel.app">GitMaintainer</a> ·
+    Package: <a href="https://www.npmjs.com/package/mcp-warden">mcp-warden</a>
+  </sub>
+</p>
 
 ## Tools I use
 

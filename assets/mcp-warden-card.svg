@@ -8,7 +8,7 @@
   <rect x="1" y="1" width="578" height="238" rx="20" fill="#0b0911" stroke="#ffffff" stroke-opacity="0.12"/>
   <rect x="1" y="1" width="578" height="4" rx="2" fill="url(#accent)"/>
   <rect x="1" y="1" width="578" height="238" rx="20" fill="url(#glow)"/>
-  <text x="28" y="39" fill="#67e8f9" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">03 / SECURITY TOOLING</text>
+  <text x="28" y="39" fill="#67e8f9" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">02 / SECURITY TOOLING</text>
   <text x="28" y="82" fill="#ffffff" font-family="Arial, sans-serif" font-size="29" font-weight="900" letter-spacing="1">MCP-WARDEN</text>
   <text x="28" y="108" fill="#bbb5c8" font-family="Arial, sans-serif" font-size="14">Policy enforcement inside TypeScript servers.</text>
   <text x="28" y="130" fill="#817b8f" font-family="Arial, sans-serif" font-size="12">Zero dependencies · O(1) rate limits · typed policy engine</text>
